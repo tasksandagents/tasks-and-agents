@@ -6,6 +6,8 @@ You see a board and pages. Your agents see the same tickets and pages through MC
 
 **Status:** you can't install it yet. It is in daily use privately, and the public version is being prepared. Tell us what you'd want from it.
 
+**Want to know when it's ready?** With a GitHub account, press **Watch** at the top of this page, then **Custom**, and tick **Releases**. GitHub will tell you when the first version is out.
+
 The pictures show made-up data: a community garden planning its spring opening.
 
 ![The ticket board: a community garden's tasks in columns, some held by an agent with steps under way](docs/board.png)
